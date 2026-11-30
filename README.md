@@ -1,6 +1,6 @@
 # 👋 Salam Alikoum — I'm Ilyes
 
-I'm a Computer Science student passionate about **Artificial Intelligence** and **Software Engineering**.  
+Passionate about **Artificial Intelligence** and **Software Engineering**.  
 I build clean, maintainable systems and experiment with modern AI: Reinforcement Learning, Computer Vision and Deep Learning.
 
 ---
